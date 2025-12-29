@@ -1,0 +1,11 @@
+{
+  "server": {
+    "listen_addr": ":4433",
+    "cert_file": "cert.pem",
+    "key_file": "key.pem"
+  },
+  "client": {
+    "server_addr": "localhost:4433",
+    "proxy_listen": ":8080"
+  }
+}
